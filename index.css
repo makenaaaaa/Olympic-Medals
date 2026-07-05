@@ -1,0 +1,21 @@
+.line {
+    fill: none;
+    stroke-width: 2px;
+}
+.line-temp {
+    stroke: red
+}
+.line-rain {
+    stroke: blue
+}
+body {
+    font: 12px Arial;
+}
+#choropleth {
+    margin-bottom: 50px; /* Add spacing between the map and legend */
+}
+
+svg {
+    display: block;
+    margin: auto; /* Center the SVGs */
+}
